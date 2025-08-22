@@ -1,0 +1,4 @@
+dev/
+
+*.sqlite
+*.sqlite-*
